@@ -1,0 +1,30 @@
+# Python
+.venv
+.venv1
+venv
+env
+ENV
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.eggs
+htmlcov
+
+# Node/JS
+node_modules
+.next
+.nuxt
+.svelte-kit
+.angular
+.parcel-cache
+.turbo
+.cache-loader
+dist
+build
+
+# Java
+target
+out
+.gradle
+gradle

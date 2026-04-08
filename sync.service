@@ -1,0 +1,14 @@
+[Unit]
+Description=File sync and project prune
+After=network.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/path/to/sync
+ExecStart=/bin/bash /path/to/sync/sh/fileMover.sh /path/to/sync/txt/folders.txt /path/to/sync/txt/exclude.txt
+ExecStart=/bin/bash /path/to/sync/sh/projectPrune.sh /path/to/Projects /path/to/sync/txt/prune.txt
+StandardOutput=append:/path/to/sync/logs/sync.log
+StandardError=append:/path/to/sync/logs/sync.log
+
+[Install]
+WantedBy=default.target
